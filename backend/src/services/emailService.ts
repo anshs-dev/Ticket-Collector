@@ -1,7 +1,7 @@
 import QRCode from 'qrcode';
 import pool from '../config/db';
 
-const GOOGLE_SCRIPT_URL = process.env.GOOGLE_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbx9vaTqVAZtFnHAsKZTEqkcR5VIDywDu62RjHdmFjvwkUtHvep1BbuJtA71hSIQnML4Zg/exec';
+const GOOGLE_SCRIPT_URL = process.env.GOOGLE_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbwXxcYt51SF3EcGcV-fr3xAT2oTJbc2pKRTtOqWKoS75E9iJs895PGTPM5ZnEgKz4P0cA/exec';
 
 interface BookingEmailData {
   booking: {
@@ -232,3 +232,5 @@ export async function sendWaitlistOffer(data: {
     throw err;
   }
 }
+
+
